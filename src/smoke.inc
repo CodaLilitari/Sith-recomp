@@ -2,6 +2,7 @@
  * translated game's own private window receives messages. We never sample
  * the desktop or use the system keyboard or mouse. */
 static DWORD start_ms, first_frame, last_action;
+static volatile LONG last_activity;
 static int step;
 static char capture[MAX_PATH];
 
@@ -74,7 +75,9 @@ static BOOL CALLBACK drive_smoke(HWND wnd, LPARAM age_ms) {
     tap(wnd, VK_ESCAPE, 1);
 #elif GAME_DROIDWORKS
     if (strcmp(cls, "wKernel")) return TRUE;
-    if (step >= 4 || age < 4800 || age - last_action < 3500) return FALSE;
+    /* Load time varies considerably on a cold disc. Wait for the first
+     * picture before skipping the intro. */
+    if (step >= 6 || !first_frame || age - first_frame < 1000 || age - last_action < 4500) return FALSE;
     native32_input_key(1, 1);
     tap(wnd, VK_ESCAPE, 1);
 #else
@@ -83,9 +86,11 @@ static BOOL CALLBACK drive_smoke(HWND wnd, LPARAM age_ms) {
     static unsigned last_count, attempts;
 #if GAME_JKDF2
     const uint32_t main_menu = 0x310bf281, single_player = 0xbe2cf558;
+    const uint32_t profile = 0x8838ed01;
     const int menu_y = 185;
 #else
     const uint32_t main_menu = 0x26fde5bf, single_player = 0x9bcd9392;
+    const uint32_t profile = 0x376200a3;
     const int menu_y = 217;
 #endif
     if (step == 0 && blits > 180 && age > 3800) {
@@ -93,7 +98,7 @@ static BOOL CALLBACK drive_smoke(HWND wnd, LPARAM age_ms) {
     } else if (step == 1 && screen == main_menu) {
         step = 2;
         select_menu(wnd, 320, menu_y);
-    } else if (step == 1 && (age - last_blit) > 1100 && attempts < 4) {
+    } else if (step == 1 && screen == profile && age - last_blit > 600 && attempts < 4) {
         ++attempts;
         for (const char *s = "Probe"; *s; ++s) PostMessageA(wnd, WM_CHAR, *s, 1);
         tap(wnd, VK_RETURN, 0x1c);
@@ -135,10 +140,19 @@ static int save_frame(const uint32_t *pixels, int w, int h) {
 
 static void progress(void) {
     static DWORD last_poll;
+    static unsigned previous;
     unsigned age = GetTickCount() - start_ms;
     if (age - last_poll < 100) return;
     last_poll = age;
     if (!reached_engine) return;
+    unsigned rendered = (unsigned)g_d3d6_counts.frames;
+#if GAME_JKDF2 || GAME_MOTS
+    rendered += blits;
+#endif
+    if (rendered != previous) {
+        previous = rendered;
+        InterlockedExchange(&last_activity, (LONG)GetTickCount());
+    }
     if (g_d3d6_counts.frames && !first_frame) first_frame = age;
 #if GAME_DROIDWORKS
     if (step && age - last_action >= 150) native32_input_key(1, 0);
@@ -154,13 +168,25 @@ static void progress(void) {
 #if GAME_INDY
     if (age < 26000 || g_d3d6_counts.draws < 40000) return;
 #elif GAME_DROIDWORKS
-    if (age < 24000 || g_d3d6_counts.frames < 60) return;
+    if (!g_d3d6_counts.frames) return;
 #else
-    if (!first_frame || age - first_frame < 3600 || g_d3d6_counts.frames < 30) return;
+    if (step < 4 || !first_frame || age - first_frame < 3600 || g_d3d6_counts.frames < 30) return;
 #endif
     int w, h, different = 0;
     const uint32_t *px = gpu3d_pixels(&w, &h);
     if (!px || w != 640 || h != 480) return;
+#if GAME_DROIDWORKS
+    /* The title crawl already exceeds the generic nonblank threshold.
+     * Match only the center of the workshop tutorial question. The game
+     * cursor and the animated workshop background are outside this area. */
+    uint32_t dialog = 2166136261u;
+    for (int y = 143; y < 342; y += 9) {
+        for (int x = 188; x < 452; x += 7)
+            dialog = (dialog ^ (px[y * w + x] & 0x00ffffffu)) * 16777619u;
+    }
+    if (dialog != 0x6b6a0629u) return;
+    fprintf(stderr, "Workshop question %08lx at %u ms\n", (unsigned long)dialog, age);
+#endif
     for (int i = 0; i < w*h; i += 31)
         if ((px[i] & 0xffffffu) != (px[0] & 0xffffffu)) ++different;
     if (different < 500) return;
@@ -171,7 +197,15 @@ static void progress(void) {
 
 static DWORD WINAPI watchdog(void *unused) {
     (void)unused;
-    Sleep(100000);
+    /* A cold CD folder on a slow disk can take several minutes to reach
+     * the mission. Bound both a stalled run and a still-changing one. */
+    DWORD began = GetTickCount();
+    for (;;) {
+        Sleep(1000);
+        DWORD last = (DWORD)InterlockedCompareExchange(&last_activity, 0, 0);
+        DWORD now = GetTickCount();
+        if (now - (last ? last : began) >= 100000 || now - began >= 360000) break;
+    }
     fputs("Smoke test timed out before the required frame.\n", stderr);
     fflush(stderr);
     TerminateProcess(GetCurrentProcess(), 21);

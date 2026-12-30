@@ -7,7 +7,7 @@ player. The reference runs help check behavior in
 [OpenJedaii](https://github.com/CodaLilitari/OpenJedaii). Each project runs independently.
 
 **Status** · In progress. All four builds have rendered an opening scene or
-workshop. The smoke check stops after capturing a frame. Full campaigns, saved
+workshop. Each smoke check stops after capturing one frame. Full campaigns, saved
 games, multiplayer, audio fidelity and different graphics drivers need further
 testing. Treat saves as experimental.
 
@@ -61,9 +61,13 @@ providing a security sandbox.
   Inspect `proof/verify.log` and `proof/startup.log`.
 - `--smoke` runs the engine in a fresh copy with synthetic input and a muted
   test session. It saves one 640×480 guest frame in `proof/frame.bmp`. Inspect
-  that file and `proof/smoke.log` together. A changing buffer alone cannot
-  identify the right scene. Menu timings and GPU startup can vary. If the
-  optional check times out, the build and `Play.cmd` remain in place.
+  that file and `proof/smoke.log` together. Indy can still be at the title
+  when the draw threshold is reached. JK and MotS look for their own profile
+  and single-player menus before waiting for 3D rendering. DroidWorks checks
+  the center of the workshop tutorial question to exclude the opening movie.
+  These screen checks target the English editions above. The watchdog allows
+  100 seconds without a new frame or menu blit and six minutes overall. If the optional
+  check times out, the build and `Play.cmd` remain in place.
 - `--stage-only` checks and copies the game files. `--lift-only` accepts a
   single first disc or matching engine EXE for translation. Both modes skip
   MSVC and can run outside Windows. Use a new directory for each invocation.

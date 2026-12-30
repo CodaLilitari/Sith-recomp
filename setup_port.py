@@ -74,14 +74,20 @@ def run_player(work, player, mode):
         shutil.copytree(work / "game", game)
         program = proof / "Check.exe"
         shutil.copyfile(work / "build" / player, program)
-        (proof / "smoke.allow").touch(exist_ok=False)
     env = dict(os.environ)
     env.pop("NATIVE32_HEADLESS", None)
     output = proof / (mode[2:] + ".log")
     print(f"Running {mode}. Details in {output}", flush=True)
     with output.open("xb") as log:
-        rec = subprocess.run([program, mode], cwd=game, stdout=log, env=env,
-                             stderr=subprocess.STDOUT, timeout=165)
+        marker = proof / "smoke.allow" if mode == "--smoke" else None
+        if marker:
+            marker.touch(exist_ok=False)
+        try:
+            rec = subprocess.run([program, mode], cwd=game, stdout=log, env=env,
+                                 stderr=subprocess.STDOUT, timeout=425 if marker else 165)
+        finally:
+            if marker:
+                marker.unlink(missing_ok=True)
     rec.check_returncode()
     content = output.read_text(encoding="utf-8", errors="replace")
     expected = {"--verify": ("Verified SHA-256",),
@@ -94,7 +100,6 @@ def run_player(work, player, mode):
         frame = proof / "frame.bmp"
         if frame.stat().st_size != 54 + 640 * 480 * 4:
             raise ValueError("Unexpected private capture size.")
-        (proof / "smoke.allow").unlink()
         print(f"Inspect the private guest frame at {frame}.", flush=True)
 
 

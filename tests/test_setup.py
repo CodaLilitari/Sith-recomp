@@ -3,6 +3,7 @@ from hashlib import sha256
 from io import BytesIO
 import json
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -167,6 +168,38 @@ class Setup(unittest.TestCase):
             run.return_value.returncode = 0
             with self.assertRaisesRegex(ValueError, "execution evidence"):
                 setup_port.run_player(self.work, "Dummy.exe", "--startup")
+
+    def prepare_smoke(self):
+        self.game.mkdir()
+        (self.game / "profile").write_bytes(b"original")
+        (self.work / "build").mkdir()
+        (self.work / "build/Dummy.exe").write_bytes(b"program")
+        return self.work / "proof"
+
+    def test_smoke_timeout_closes_private_run(self):
+        proof = self.prepare_smoke()
+
+        def timeout(command, *, cwd, timeout, **kwargs):
+            self.assertEqual(command, [proof / "Check.exe", "--smoke"])
+            self.assertEqual(cwd, proof / "game")
+            self.assertTrue((proof / "smoke.allow").is_file())
+            self.assertGreater(timeout, 360)
+            (cwd / "profile").write_bytes(b"test")
+            raise subprocess.TimeoutExpired(command, timeout)
+
+        with patch("setup_port.subprocess.run", side_effect=timeout):
+            with self.assertRaises(subprocess.TimeoutExpired):
+                setup_port.run_player(self.work, "Dummy.exe", "--smoke")
+        self.assertFalse((proof / "smoke.allow").exists())
+        self.assertEqual((self.game / "profile").read_bytes(), b"original")
+
+    def test_zero_exit_with_no_render_cannot_pass_smoke(self):
+        proof = self.prepare_smoke()
+        with patch("setup_port.subprocess.run") as run:
+            run.return_value.returncode = 0
+            with self.assertRaisesRegex(ValueError, "execution evidence"):
+                setup_port.run_player(self.work, "Dummy.exe", "--smoke")
+        self.assertFalse((proof / "smoke.allow").exists())
 
     def test_dispatch_header_is_per_image(self):
         for name in media.GAMES:

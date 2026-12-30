@@ -1,0 +1,124 @@
+{
+  "id": "indy",
+  "title": "Indiana Jones and the Infernal Machine",
+  "engine": "Resource/Indy3D.EXE",
+  "player": "InfernalMachine.exe",
+  "entry": "0x4f73c0",
+  "winmain": "0x41cc10",
+  "startup": "0x41cc70",
+  "edition": "US Windows CD, v1.0 (1999)",
+  "volumes": [
+    {
+      "disc": 1,
+      "label": "J3D_VER1_1",
+      "files": [
+        {
+          "path": "KeySets/Gravis GamePad Pro.kfg",
+          "size": 1960,
+          "sha256": "63475c0a0d694da36c6b151168a0347323066c7d488968541a3f010b334d8e9c"
+        },
+        {
+          "path": "KeySets/Gravis Xterminator Digital GamePad.kfg",
+          "size": 2193,
+          "sha256": "b0f54c02a2881c6329e0e0b39ae2882b3f063d26426ff5e8309ebb9365885e2b"
+        },
+        {
+          "path": "KeySets/InterAct HammerHead Fx.kfg",
+          "size": 2176,
+          "sha256": "3b314975a3a204804ba255e5507031235a2e6b96643790a2ef93a14d6147fb4e"
+        },
+        {
+          "path": "KeySets/Logitech WingMan Extreme Digital 3D.kfg",
+          "size": 2125,
+          "sha256": "4d53ba7817c7f69766f957d8fe2e9a6cde1031f59168bb41d3b8151fb0a981f6"
+        },
+        {
+          "path": "KeySets/Logitech WingMan Gamepad Extreme.kfg",
+          "size": 2074,
+          "sha256": "125dcbad8eaebed433fed33d37b71cc81e6e67f42d0dab6b74cec146c7b7b129"
+        },
+        {
+          "path": "KeySets/MS SideWinder Precision Pro.kfg",
+          "size": 2035,
+          "sha256": "f54dee672572c58e1f46e5f07991a7664092825b3cda195d210b8f861a10ae54"
+        },
+        {
+          "path": "KeySets/MS SideWinder game pad.kfg",
+          "size": 1960,
+          "sha256": "82ee64bdd5c5a4d40543258882247b3b93256b32fc4be4ce84f2f05e8440eb47"
+        },
+        {
+          "path": "KeySets/Mad Catz Panther DX.kfg",
+          "size": 2193,
+          "sha256": "6f1538e8f7876421442a81b8c957d6954cde2da779f4065b75a820007cb224d4"
+        },
+        {
+          "path": "KeySets/Mad Catz Panther XL.kfg",
+          "size": 2227,
+          "sha256": "f1810f1e833294ed5370fef9ae404cc639e6f8fdb5e17b641c9237b226341258"
+        },
+        {
+          "path": "KeySets/Microsoft SideWinder Precision Pro.kfg",
+          "size": 2159,
+          "sha256": "a005b8d8ac42aca4f997fe50a3c433b0f619b039cdc371338d5cde499b85c05e"
+        },
+        {
+          "path": "KeySets/Microsoft SideWinder game pad.kfg",
+          "size": 2074,
+          "sha256": "125dcbad8eaebed433fed33d37b71cc81e6e67f42d0dab6b74cec146c7b7b129"
+        },
+        {
+          "path": "Resource/CD1.GOB",
+          "size": 353488544,
+          "sha256": "d624cad519f9727332b3c235df8abae694c2783d2a9ea31367fc75d05174e82e"
+        },
+        {
+          "path": "Resource/Indy3D.EXE",
+          "size": 1539072,
+          "sha256": "3fbaf8cd401b4af80967cbe42e3420fb803288b336ebbe72a9a01b6dfd661a53"
+        },
+        {
+          "path": "Resource/Jones3D.GOB",
+          "size": 49305685,
+          "sha256": "27699241fb22611d516b1a1833572742a0b655c5199d39d584b9ef77c1671c26"
+        },
+        {
+          "path": "Resource/jonesopn.snm",
+          "size": 14451896,
+          "sha256": "e341b4c08a8a1e48cca6a48c5f59e06269196baef47893e8994beae9f1ae74f2"
+        },
+        {
+          "path": "Resource/jonesopn_3.snm",
+          "size": 7550476,
+          "sha256": "514b80c473c96ba8aa9c67d256591830a9483db45c9dea9c230ee7be4771d63a"
+        },
+        {
+          "path": "Resource/jonesopn_4.snm",
+          "size": 9112480,
+          "sha256": "a06d0010fe2797bb0b0bfd6374093061202b4fe27aa9f9a616a74088c0d8c302"
+        },
+        {
+          "path": "Resource/jonesopn_5.snm",
+          "size": 11410752,
+          "sha256": "8102925a3f9552944e463d5edfa88f3e1e292136e20f96c642de4ea39d816af9"
+        },
+        {
+          "path": "Resource/jonesopn_8.snm",
+          "size": 19349746,
+          "sha256": "2e4ccdbe361c182059627e4694b1ac3c3077276c66682eac7391b95352ffa7e4"
+        }
+      ]
+    },
+    {
+      "disc": 2,
+      "label": "J3D_VER1_2",
+      "files": [
+        {
+          "path": "Resource/CD2.GOB",
+          "size": 438468652,
+          "sha256": "99b2676554f1d37f26cf9d879c47f6f5e1cde45549cf32852eaeb57e122abb3f"
+        }
+      ]
+    }
+  ]
+}

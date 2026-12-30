@@ -1,0 +1,431 @@
+{
+  "id": "mots",
+  "title": "Star Wars Jedi Knight: Mysteries of the Sith",
+  "edition": "US CD, alternate data track (1998)",
+  "engine": "JKM.EXE",
+  "player": "MysteriesOfTheSith.exe",
+  "entry": "0x56d3a0",
+  "winmain": "0x421dd0",
+  "startup": "0x421e00",
+  "volumes": [
+    {
+      "disc": 1,
+      "label": "SITH",
+      "files": [
+        {
+          "path": "GAMEDATA/CONTROLS/CH F-16 COMBAT STICK.CTM",
+          "target": "Controls/CH F-16 COMBAT STICK.CTM",
+          "size": 1615,
+          "sha256": "51eccba9b5c1d4497c33c0fbb484b8846f7fe7daaa5a21ff9b1dbc2ebe9957ca"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/CH FLIGHTSTICK PRO OPTIMIZED W_KEYBOARD.CTM",
+          "target": "Controls/CH FLIGHTSTICK PRO OPTIMIZED W_KEYBOARD.CTM",
+          "size": 1465,
+          "sha256": "8d9884eb830aa1050291284b8ec7991ae2afa025ca1dfdc8fa793c7901b88826"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/CH FLIGHTSTICK PRO.CTM",
+          "target": "Controls/CH FLIGHTSTICK PRO.CTM",
+          "size": 1453,
+          "sha256": "2fdb35d6ba214211d5461b2f67d06d3c28967b695ac65953b2037f27c4691093"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/CHIP'S PRECISION PRO CONFIGURATION.CTM",
+          "target": "Controls/CHIP'S PRECISION PRO CONFIGURATION.CTM",
+          "size": 1532,
+          "sha256": "5a92ff8189778b540dd118a83dbcbc20e7a0fffbb3f1f654d48db0645aa5001d"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/GRAVIS GAMEPAD PRO.CTM",
+          "target": "Controls/GRAVIS GAMEPAD PRO.CTM",
+          "size": 1496,
+          "sha256": "463ffa63bbfa42f2b8b6d9b23b0210dfb666121dfd3055667314983ad3a12a24"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/LOGITECH CYBERMAN 2.CTM",
+          "target": "Controls/LOGITECH CYBERMAN 2.CTM",
+          "size": 1537,
+          "sha256": "0523fdf0797f1039e0222abdde900db099772cbbc94def81191c0ce1ef6510d7"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/LOGITECH THUNDERPAD DIGITAL.CTM",
+          "target": "Controls/LOGITECH THUNDERPAD DIGITAL.CTM",
+          "size": 1524,
+          "sha256": "0eda3c1a8b8d635e1e022ef584afaaa93180d8b6fa016b8a2a8384654a0694c3"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/LOGITECH WINGMAN EXTREME DIGITAL.CTM",
+          "target": "Controls/LOGITECH WINGMAN EXTREME DIGITAL.CTM",
+          "size": 1524,
+          "sha256": "67b3459fd5596960249b68f067a591e18fb55de988096e26f25f4f97ec0f5320"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/LOGITECH WINGMAN WARRIOR.CTM",
+          "target": "Controls/LOGITECH WINGMAN WARRIOR.CTM",
+          "size": 1485,
+          "sha256": "28c55f50e0becb9bada595c6880b06051f75036f1bf63d1b0cdf73b995c05e1d"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/MS SIDEWINDER 3D PRO.CTM",
+          "target": "Controls/MS SIDEWINDER 3D PRO.CTM",
+          "size": 1517,
+          "sha256": "9fcef66c26aac25eb18539cfea9a2b2565a402ee6834ee38a93ee5e0938b2c6b"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/MS SIDEWINDER GAMEPAD.CTM",
+          "target": "Controls/MS SIDEWINDER GAMEPAD.CTM",
+          "size": 1524,
+          "sha256": "dedc9b80fefe098628a668570bb6cb7b94af728c27e874056757907d4cbec2cc"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/MS SIDEWINDER PRECISION PRO OR FF.CTM",
+          "target": "Controls/MS SIDEWINDER PRECISION PRO OR FF.CTM",
+          "size": 1658,
+          "sha256": "5b4d73469e03612cb5ca672e8e47fd377903ff43aaf39742002c029d3ddf9213"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/SPACETEC SPACEORB 360.CTM",
+          "target": "Controls/SPACETEC SPACEORB 360.CTM",
+          "size": 1520,
+          "sha256": "7c4cc73321b32751a870014f3204b5e5fff04d5379e5c9545f5c6575285a795c"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/THRUSTMASTER FCS OPTIMIZED W_KEYBOARD.CTM",
+          "target": "Controls/THRUSTMASTER FCS OPTIMIZED W_KEYBOARD.CTM",
+          "size": 1465,
+          "sha256": "67ca8e56fe6d2185f4e35c9235d663f2401dfdd1c2ca0813ae16b42aed2611d6"
+        },
+        {
+          "path": "GAMEDATA/CONTROLS/THRUSTMASTER FCS.CTM",
+          "target": "Controls/THRUSTMASTER FCS.CTM",
+          "size": 1462,
+          "sha256": "bd497b578477ca293eaba9a06ab5885ad296d722c3d2ae555d2ee1804ce162a2"
+        },
+        {
+          "path": "GAMEDATA/EPISODE/JKM.GOO",
+          "target": "Episode/JKM.GOO",
+          "size": 36273376,
+          "sha256": "08e5717915c8fc37bab80b8ffd5e7e1fb0ff2817fe48cb151884c5bf8639a66a"
+        },
+        {
+          "path": "GAMEDATA/EPISODE/JKM_KFY.GOO",
+          "target": "Episode/JKM_KFY.GOO",
+          "size": 6681212,
+          "sha256": "e18a010cc528fa1ada157a95ce892404680638953fc446c543e050569380271b"
+        },
+        {
+          "path": "GAMEDATA/EPISODE/JKM_MP.GOO",
+          "target": "Episode/JKM_MP.GOO",
+          "size": 14810929,
+          "sha256": "92e3895aa5ae179861f8174dd23c03506acad270916c7f58b7b8f260d7a36bcd"
+        },
+        {
+          "path": "GAMEDATA/EPISODE/JKM_SABER.GOO",
+          "target": "Episode/JKM_SABER.GOO",
+          "size": 2482800,
+          "sha256": "96de1386619892a1f5ed35b72f8e239e072a76879d503a9d6aca4caee8e9dc22"
+        },
+        {
+          "path": "GAMEDATA/EXE/JKM.EXE",
+          "target": "JKM.EXE",
+          "size": 1759744,
+          "sha256": "23cd064217f904d36d896f52d3cdd17635bb85441a12e0415c0637504191d974"
+        },
+        {
+          "path": "GAMEDATA/MININSTALL/JKMSNDLO.GOO",
+          "target": "Resource/JKMSNDLO.GOO",
+          "size": 47200181,
+          "sha256": "b80029082c93c7c47fd886ab659f41b5318fed1fa34b173cf5fd1bb7226d3462"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/JK_.CD",
+          "target": "Disc1/GameData/Resource/JK_.CD",
+          "size": 4,
+          "sha256": "efb79bac576656a08243b250ab333781d1c6f7e87a1572caff15b8db12de1679"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/JKMRES.GOO",
+          "target": "Resource/JKMRES.GOO",
+          "size": 86091024,
+          "sha256": "fa615eafa30114afd5e38369d790e721df56ce9a4ef62b66f34fc41b7c048a12"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/FINALE.SAN",
+          "target": "Resource/Video/FINALE.SAN",
+          "size": 10516004,
+          "sha256": "86e29e217e241f73dbb6936c857956f282ab43c0968fae47f8a867c8062837d0"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/JKMINTRO.SAN",
+          "target": "Resource/Video/JKMINTRO.SAN",
+          "size": 20470412,
+          "sha256": "db22da0ce10587cb31f5f785787428e4642747d485c665db3435524ad0d9f3e3"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S1L1ECS.SAN",
+          "target": "Resource/Video/S1L1ECS.SAN",
+          "size": 3017962,
+          "sha256": "269537bdd0a4292de709b410f95788a83602d1436615f8126f873d6fe94b4919"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S1L1OCS.SAN",
+          "target": "Resource/Video/S1L1OCS.SAN",
+          "size": 21343994,
+          "sha256": "5b43637edc2c78c52dac9e807c9e71bdf203e4a89bf4e3681269b933d5552356"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S1L2ECS.SAN",
+          "target": "Resource/Video/S1L2ECS.SAN",
+          "size": 5264522,
+          "sha256": "c19d9e35abcda59f4dee72f3f4be2aa52a2f3063a30ead8036702b976d37606a"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S1L2OCS.SAN",
+          "target": "Resource/Video/S1L2OCS.SAN",
+          "size": 3765086,
+          "sha256": "4cd647a2d890d372dc0926f7bbcde655e4af4619724703210dfc5bcddb69fe78"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S1L3ECS.SAN",
+          "target": "Resource/Video/S1L3ECS.SAN",
+          "size": 3531672,
+          "sha256": "56aefa4c96cb8b0b80f698eea663400e0fbe51f00a20a5cece65ec7ea97f0743"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S1L3OCS.SAN",
+          "target": "Resource/Video/S1L3OCS.SAN",
+          "size": 4613822,
+          "sha256": "21564570da84392cd24b70cce9efb58aa2c00aaacb72448f9c198eb0d9dcf64a"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S1L4ECS.SAN",
+          "target": "Resource/Video/S1L4ECS.SAN",
+          "size": 11224472,
+          "sha256": "69f2f7764333e83a35acc8ff9e039133b5a3bff64984c07db71d8dbf9cc2a416"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S2L1ECS.SAN",
+          "target": "Resource/Video/S2L1ECS.SAN",
+          "size": 18211934,
+          "sha256": "f30cb3cc3fed2f657bf1770dcc0eb0cf3529c079c396dbc187f47e0700f72161"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S2L1OCS.SAN",
+          "target": "Resource/Video/S2L1OCS.SAN",
+          "size": 13989038,
+          "sha256": "309484d98ab31a99421d934193312a2a45569b15b22ce5a45b254ae422790126"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S2L2AECS.SAN",
+          "target": "Resource/Video/S2L2AECS.SAN",
+          "size": 2015918,
+          "sha256": "d217d5617c534e5c40ba396a4d89547e0ef6b94ee856befd23c3be72ebd3ddfd"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S2L2ECS.SAN",
+          "target": "Resource/Video/S2L2ECS.SAN",
+          "size": 6539364,
+          "sha256": "1c05130e730beafb05b2d57a97517cf0cf5dc23bca0d0ef69d357e6caffbaacf"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S2L2OCS.SAN",
+          "target": "Resource/Video/S2L2OCS.SAN",
+          "size": 2921726,
+          "sha256": "2c4fe1ec6f9be3603f6d99b9cabf7d15515037d3067135a0604f2f18bfdf0d65"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S2L4ECS.SAN",
+          "target": "Resource/Video/S2L4ECS.SAN",
+          "size": 7935820,
+          "sha256": "bbb71166d7250c9d91d99d9603afb34d015530d4db7dc5340137bd7bf692be17"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S4L1ECS.SAN",
+          "target": "Resource/Video/S4L1ECS.SAN",
+          "size": 4463222,
+          "sha256": "1653c8e038dd09c07a56edaba85658490094e6596a620e6e82926d7cd950c82c"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S4L1OCS.SAN",
+          "target": "Resource/Video/S4L1OCS.SAN",
+          "size": 8880026,
+          "sha256": "4ad247e2ad0c6a9553b63f8259d23cd4859b4fb42cdba098d0d10387beccf848"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S4L2ECS.SAN",
+          "target": "Resource/Video/S4L2ECS.SAN",
+          "size": 3428618,
+          "sha256": "1cf6a082bd689309fdeedb96f38f242109a7a50b1f1cb43196ccbf0e3094e96d"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S4L2OCS.SAN",
+          "target": "Resource/Video/S4L2OCS.SAN",
+          "size": 4486190,
+          "sha256": "3bd95b4e2724b4d5e429bb10505b16b27f9d16d0b756bfffc782a5f50c138230"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S4L3ECS.SAN",
+          "target": "Resource/Video/S4L3ECS.SAN",
+          "size": 2959730,
+          "sha256": "22856a6a88d92245aec80d83a70539b1cabc1d7e75e8af2f0a45adb51b0630f6"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S4L3OCS.SAN",
+          "target": "Resource/Video/S4L3OCS.SAN",
+          "size": 2726502,
+          "sha256": "e5b6f7f82c1fad66f93874b0316bae5ff511b22c4c1e6bff060d095eb69d9937"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S5L2OCS.SAN",
+          "target": "Resource/Video/S5L2OCS.SAN",
+          "size": 10009760,
+          "sha256": "720fbc3f825ce08029e1dbfa75da0340cfe8e9b59ce597bc316c689bd41bdfc0"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/S5L3ECS.SAN",
+          "target": "Resource/Video/S5L3ECS.SAN",
+          "size": 12433220,
+          "sha256": "82a41e4317c0f231b5f0c4e985a947ec72a3225168390b88cbd3ee486bafe18d"
+        }
+      ]
+    },
+    {
+      "label": "JEDI_2",
+      "files": [
+        {
+          "path": "GAMEDATA/EPISODE/JK1.GOB",
+          "target": "Disc2/GAMEDATA/EPISODE/JK1.GOB",
+          "size": 34861164,
+          "sha256": "009210a248c8cfed92d1b8e2c41d042470e7e53611e0adf044b1f48297f96a16"
+        },
+        {
+          "path": "GAMEDATA/EPISODE/JK1CTF.GOB",
+          "target": "Disc2/GAMEDATA/EPISODE/JK1CTF.GOB",
+          "size": 5964087,
+          "sha256": "da98fe3fc769168f1bb562cc1f6532560b12d8e920fd6c34586d69b424b5b1fc"
+        },
+        {
+          "path": "GAMEDATA/EPISODE/JK1MP.GOB",
+          "target": "Disc2/GAMEDATA/EPISODE/JK1MP.GOB",
+          "size": 3337481,
+          "sha256": "27a4b3642e0965753232f35b1e8e846c91df1eca1da77398b5efda66ca369a2e"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/JK_.CD",
+          "target": "Disc2/GAMEDATA/RESOURCE/JK_.CD",
+          "size": 4,
+          "sha256": "a76ac7baa82a061dea251489cf06d1e8a17245aae5ba3141e5c237fc3d78b031"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/RES2.GOB",
+          "target": "Disc2/GAMEDATA/RESOURCE/RES2.GOB",
+          "size": 56069075,
+          "sha256": "c75f7d5211bdd2e07a3af6a987c718037e8f0fd6909018ddb4327137bf3a7ebf"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/23A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/23A.SMK",
+          "size": 7292120,
+          "sha256": "785f16600013f6745b6a4926f15cfb11074ecbfd45f6680a39f844ad1f045368"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/25A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/25A.SMK",
+          "size": 3422272,
+          "sha256": "4cdf854f20764adbdfe4e513e114cca909dbfb373288dcf3182eb79da73b7271"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/27A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/27A.SMK",
+          "size": 6329724,
+          "sha256": "83fca91b93d60401841cfbbc65cba617d4e48b34fe310f8aefea694cc79b0b98"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/33-34A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/33-34A.SMK",
+          "size": 57406636,
+          "sha256": "69de8260e7a32f24540e4b9adaa238e952628b27cebd0ac90ceda4e8933533c3"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/36A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/36A.SMK",
+          "size": 6574636,
+          "sha256": "daba8460971030e5ddf3f7761b5eee13c537f327f632124e20b2a3cfec141bb1"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/38A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/38A.SMK",
+          "size": 20863376,
+          "sha256": "4ea4f285f7310151987350713b75f56d4fdcdc3747d6514f93994dc2990adecd"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/39A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/39A.SMK",
+          "size": 9040092,
+          "sha256": "8f14454469a666764cc6e48981ee8e956a9fbe6218876b2dcbb31a324637297a"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/41-42A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/41-42A.SMK",
+          "size": 38412692,
+          "sha256": "7f09a3087f518242bcb1c2a0e96f6e9163b638112d621a0225fb32e691b27f72"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/41DA.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/41DA.SMK",
+          "size": 1333128,
+          "sha256": "8d2e51b81c1cfa6d27ca1faa6aab9cb91d770bcbbde3dd68ddbad56c7b4521d7"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/41DSA.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/41DSA.SMK",
+          "size": 5660136,
+          "sha256": "09987732603022b337e72a61a0a0887413aec18a409d81b714e8594b32f76cbb"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/44A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/44A.SMK",
+          "size": 18742876,
+          "sha256": "9bdd075861132409dcef51dda953a60f92387f16a6a8c5cff544f072aefb3327"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/46A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/46A.SMK",
+          "size": 4525116,
+          "sha256": "ee6521706ef79e1432af7c0fb126e2c54ec9c08a8e4c4c9176c5352013231f1c"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/48A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/48A.SMK",
+          "size": 5671632,
+          "sha256": "760a078226e4d85572b4754f8d1f11a113d2bbfa6ca4c702bd4b254cf172b9a9"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/50A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/50A.SMK",
+          "size": 7643172,
+          "sha256": "16334190f5e2dd26f06f7fc67271e9db718986b1e37378a0b7399f0c907af422"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/52-53A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/52-53A.SMK",
+          "size": 28729156,
+          "sha256": "4db621accffda1261965b9d4dd17839d15a0e34d5dba1a2f0fe7754f403fdf8a"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/54A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/54A.SMK",
+          "size": 9790120,
+          "sha256": "b812e642e23fcdeaad1c48000875b36f87917418b518798c29505f1f5517fb73"
+        },
+        {
+          "path": "GAMEDATA/RESOURCE/VIDEO/57A.SMK",
+          "target": "Disc2/GAMEDATA/RESOURCE/VIDEO/57A.SMK",
+          "size": 22838244,
+          "sha256": "f6bd6dc4bb3816b2f0fb66eeea47f3343b6bbeebbd1840a8a7aeae0f88cd7e04"
+        }
+      ]
+    }
+  ]
+}

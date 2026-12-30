@@ -1,0 +1,33 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Star Wars: DroidWorks",
+  "wikidata": "Q7601083",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "revision": "US CD (1998)",
+    "files": [
+      {
+        "name": "DroidWorks.exe",
+        "sha1": "9980e77a11ff7074a5eef72c37a8eaae5f522435",
+        "crc32": "bf8d1c21",
+        "size": 1299968
+      }
+    ]
+  },
+  "project": "Sith-recomp",
+  "status": "in-progress",
+  "targets": [
+    "Windows"
+  ],
+  "toolchain": "PCRecomp",
+  "approach": "Generate C from a verified retail executable locally and build an x86 native32 reference player with MSVC.",
+  "links": [
+    {
+      "label": "Retail file manifest",
+      "url": "https://github.com/CodaLilitari/Sith-recomp/blob/main/profiles/droidworks.json"
+    }
+  ],
+  "notes": "Supply matching CD data in the order listed in the README. Full campaign progression remains unverified."
+}

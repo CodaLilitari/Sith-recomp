@@ -1,0 +1,210 @@
+{
+  "id": "droidworks",
+  "title": "Star Wars: DroidWorks",
+  "edition": "US CD (1998)",
+  "engine": "DroidWorks.exe",
+  "player": "DroidWorksRecomp.exe",
+  "entry": "0x508500",
+  "winmain": "0x41b250",
+  "startup": "0x506fc0",
+  "volumes": [
+    {
+      "disc": 1,
+      "label": "DroidWorks",
+      "files": [
+        {
+          "path": "DroidWorks.exe",
+          "target": "DroidWorks.exe",
+          "size": 1299968,
+          "sha256": "b72a09c41699429118d184303a412897fb5c7f8e95ba61e4c64c4b797617e346"
+        },
+        {
+          "path": "dwCD.gob",
+          "target": "dwCD.gob",
+          "size": 174259022,
+          "sha256": "ace5e9430cec2a1e8559d8dfb7a837b725e8ccdbe04686808a823a219ea1c7bc"
+        },
+        {
+          "path": "dwHD.gob",
+          "target": "dwHD.gob",
+          "size": 49836177,
+          "sha256": "f4fce48e74cb5664c5fc5d0563fa61acb86140feee021a40daf05b5d5798aeb1"
+        },
+        {
+          "path": "dwMin.gob",
+          "target": "dwMin.gob",
+          "size": 12896041,
+          "sha256": "99870240fe5acc2398e84ae5dd0c92264ec59fc2025ea720664c9f8cbdd04c34"
+        },
+        {
+          "path": "dwStream.gob",
+          "target": "dwStream.gob",
+          "size": 19328518,
+          "sha256": "a0f2c4be09151990d3760b6785ff8ecb105acb95d9e0138b1e28d4cd6cf8c197"
+        },
+        {
+          "path": "Movie/Complete_A.san",
+          "target": "Movie/Complete_A.san",
+          "size": 8168192,
+          "sha256": "6be42a4da2d082c50a938f5d6b358abe55e12cf025df91e60823c72da1d1eab6"
+        },
+        {
+          "path": "Movie/Complete_B.san",
+          "target": "Movie/Complete_B.san",
+          "size": 8628558,
+          "sha256": "87ad708f154e15ed00fe75b248c4ecccdeb916686a2e469b0a907e9874463866"
+        },
+        {
+          "path": "Movie/Complete_C.san",
+          "target": "Movie/Complete_C.san",
+          "size": 8120762,
+          "sha256": "aee361bd960dc4f04a589cce6471ca6c7fa5691e32d6feae8432589b2e058acb"
+        },
+        {
+          "path": "Movie/Congrats_A.san",
+          "target": "Movie/Congrats_A.san",
+          "size": 9980248,
+          "sha256": "d7b30ea9a7ee93070a01b4d20d5c6fbdaad4d67d8dfc934495045d68def2f4dc"
+        },
+        {
+          "path": "Movie/Congrats_B.san",
+          "target": "Movie/Congrats_B.san",
+          "size": 8654542,
+          "sha256": "3cb752186e4682cbfb4799cdd73e7f0acbc7e4ed807eef9a9cfc70ba64e6b66c"
+        },
+        {
+          "path": "Movie/Crystal01.san",
+          "target": "Movie/Crystal01.san",
+          "size": 14229874,
+          "sha256": "42bed247a1b2077ec3dafe378ce8152f11e6c0e83d7441a1b8568fffb7ea6d4b"
+        },
+        {
+          "path": "Movie/CrystAL02.san",
+          "target": "Movie/CrystAL02.san",
+          "size": 11668758,
+          "sha256": "19e443ae182ba38fa21bc02d8ebb8675741714ffcdbb6d69b65df1549f092e0e"
+        },
+        {
+          "path": "Movie/Crystal03.san",
+          "target": "Movie/Crystal03.san",
+          "size": 12937082,
+          "sha256": "de2ebba05cc64aac5aa14208da958c11e566f96db2a61260eff5946c495ceb9b"
+        },
+        {
+          "path": "Movie/Data.san",
+          "target": "Movie/Data.san",
+          "size": 11041426,
+          "sha256": "24a5e5fec05b922fec73b2066846b166af64752338a39f5f0232c9fcfb85259f"
+        },
+        {
+          "path": "Movie/DROIDS.SAN",
+          "target": "Movie/DROIDS.SAN",
+          "size": 280158,
+          "sha256": "cb6d586da4d3500b0408040c89aee4813d5c6c60713e868ac97c0fb9c5c0819a"
+        },
+        {
+          "path": "Movie/Ending.san",
+          "target": "Movie/Ending.san",
+          "size": 16713814,
+          "sha256": "f6990e7c523373392691a49c207f27941b2bceb496d872c44fb3d789eddbbaf0"
+        },
+        {
+          "path": "Movie/JawaOut.san",
+          "target": "Movie/JawaOut.san",
+          "size": 1770266,
+          "sha256": "430c8b024596817ef40b457565c88a502e863e30656acb37a443d565b02566b1"
+        },
+        {
+          "path": "Movie/Lllogo.san",
+          "target": "Movie/Lllogo.san",
+          "size": 1321388,
+          "sha256": "54d9a4ac7f0db3f4d44e554ffcb0b52d8e778356d72cf5b5109f4c473863cd16"
+        },
+        {
+          "path": "Movie/Opening.san",
+          "target": "Movie/Opening.san",
+          "size": 36372178,
+          "sha256": "8d10347f2dd48e90b72cdd1eea4f42f462260d34702e32a55d1148766a5c834e"
+        },
+        {
+          "path": "Movie/OSTART.SAN",
+          "target": "Movie/OSTART.SAN",
+          "size": 1696186,
+          "sha256": "94eacd84bbaece0be01962d1ea23ecbb0f7588cb998a5472d4f60a22c2efb68e"
+        },
+        {
+          "path": "Movie/OStart2.san",
+          "target": "Movie/OStart2.san",
+          "size": 1693402,
+          "sha256": "e0a650311c980e027ff205dd1b3427bc887c4908ff401c118ac705b1e14ab268"
+        },
+        {
+          "path": "Movie/RefIntro.san",
+          "target": "Movie/RefIntro.san",
+          "size": 6627802,
+          "sha256": "fb9da685817335284e8a09d0a6953a1662d4416adf523c28b93e64a9a4fb4497"
+        },
+        {
+          "path": "Movie/REFROOM.SAN",
+          "target": "Movie/REFROOM.SAN",
+          "size": 1976380,
+          "sha256": "e912f3110df3d6ec9ce7f889e36f3b2f88276de4779595c7f0999b912ea38726"
+        },
+        {
+          "path": "Movie/RStart.san",
+          "target": "Movie/RStart.san",
+          "size": 1585468,
+          "sha256": "083e272a0abfe2fac484106a82c6c57d19a640acdd16dce71c15e017fb1a18e4"
+        },
+        {
+          "path": "Movie/SEcrystal01.san",
+          "target": "Movie/SEcrystal01.san",
+          "size": 6587554,
+          "sha256": "3f78f1ad7dd7fa72afef3bd01833ca37c5aaaab73f7b0fac53b81ebbde026987"
+        },
+        {
+          "path": "Movie/SEcrystal02.san",
+          "target": "Movie/SEcrystal02.san",
+          "size": 5841432,
+          "sha256": "13add1e140087e1cd65533a0efb3204450de82f74152464a8e57283d951af878"
+        },
+        {
+          "path": "Movie/SEcrystal03.san",
+          "target": "Movie/SEcrystal03.san",
+          "size": 6724342,
+          "sha256": "51d60811dd2ebd965a6b94a755d3704ca9eb9e6129191ce82ad90ced35d88170"
+        },
+        {
+          "path": "Movie/SignIn.san",
+          "target": "Movie/SignIn.san",
+          "size": 3170102,
+          "sha256": "f2de3cfc207997ffb6fb24145f5fabfec0056cfa73af067047ce9a1fe8136b33"
+        },
+        {
+          "path": "Movie/SJcrystal02.san",
+          "target": "Movie/SJcrystal02.san",
+          "size": 18436576,
+          "sha256": "5609338e3eaf38d9997e8ff41c02324b3c07d0767d49512bebc7b69d53356c89"
+        },
+        {
+          "path": "Movie/Swcrystal01.san",
+          "target": "Movie/Swcrystal01.san",
+          "size": 13402830,
+          "sha256": "33934f505a4cb4ec79dfdc5d0a3b0ad51c6e4e6b6fc3c17c645a50b3f7315064"
+        },
+        {
+          "path": "Movie/Swcrystal03.san",
+          "target": "Movie/Swcrystal03.san",
+          "size": 5494944,
+          "sha256": "34b9c1dc639e055139be23442fc0e271a773f63d2b5c8e861434e19cf4bc571f"
+        },
+        {
+          "path": "Movie/WSTART.SAN",
+          "target": "Movie/WSTART.SAN",
+          "size": 926554,
+          "sha256": "ee3d9119d734e9d8f819da997662ae79c6e4241152959441e65b1b35430cadbb"
+        }
+      ]
+    }
+  ]
+}
